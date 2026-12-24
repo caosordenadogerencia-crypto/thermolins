@@ -1,5 +1,4 @@
 {
-  "rewrites": [{ "source": "/doiscursos", "destination": "/doiscursos.html" }],
   "headers": [
     { "source": "/", "headers": [{ "key": "X-Robots-Tag", "value": "index, follow" }] }
   ]
