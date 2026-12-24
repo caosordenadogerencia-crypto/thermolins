@@ -17,7 +17,7 @@
 <style>
 :root{--bg:#1b1e21;--bg2:#23272b;--red:#c9a45c;--red2:#e2c27d;--gold:#c9a45c;--ink:#fff;--mut:#c9bfc0;--line:#383d42}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,system-ui,Arial,sans-serif;line-height:1.65;font-size:18px;-webkit-font-smoothing:antialiased}
+body{margin:0;background:#1b1e21;color:var(--ink);font-family:Inter,system-ui,Arial,sans-serif;line-height:1.65;font-size:18px;-webkit-font-smoothing:antialiased}
 img{max-width:100%;display:block}a{color:inherit}
 .wrap{max-width:1120px;margin:0 auto;padding:0 24px}.narrow{max-width:760px}
 h1,h2,h3{font-family:Anton,Impact,sans-serif;font-weight:400;text-transform:uppercase;line-height:1.08;margin:0}
@@ -47,7 +47,7 @@ header.top{position:absolute;inset:0 0 auto;z-index:5;padding:22px 24px;display:
 .stats{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:70px;border-top:1px solid var(--line);padding-top:44px;text-align:center}
 .stats b{display:block;font:400 clamp(44px,7vw,84px)/1 Anton,sans-serif;color:#fff}.stats span{font-size:14px;letter-spacing:.12em;text-transform:uppercase;color:var(--mut)}
 /* gallery */
-.gal{background:var(--bg2)}.gal .head{text-align:center;margin-bottom:56px}.gal .head p{max-width:560px;margin:18px auto 0}
+.gal{background:#23272b99}.gal .head{text-align:center;margin-bottom:56px}.gal .head p{max-width:560px;margin:18px auto 0}
 .grid3{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
 .shot{position:relative;border-radius:22px;overflow:hidden;aspect-ratio:4/5;background:#000}
 .shot img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s}.shot:hover img{transform:scale(1.06)}
@@ -63,7 +63,7 @@ header.top{position:absolute;inset:0 0 auto;z-index:5;padding:22px 24px;display:
 .checks li{position:relative;padding-left:32px;color:#eadfe0}.checks li:before{content:"";position:absolute;left:0;top:.5em;width:16px;height:2px;background:var(--red)}
 .checks li:after{content:"";position:absolute;left:0;top:calc(.5em - 4px);width:2px;height:10px;background:var(--red);display:none}
 /* video */
-.vid{background:var(--bg2);text-align:center}.vid .head p{max-width:560px;margin:18px auto 44px}
+.vid{background:#23272b99;text-align:center}.vid .head p{max-width:560px;margin:18px auto 44px}
 .player{position:relative;aspect-ratio:16/9;border-radius:24px;overflow:hidden;background:#000;border:1px solid var(--line);max-width:960px;margin:auto}
 .player button{position:absolute;inset:0;width:100%;border:0;background:linear-gradient(145deg,#23272b,#3b392f 55%,#1b1e21);color:#fff;cursor:pointer;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px;font:700 15px Inter}
 .player button i{display:grid;place-items:center;width:84px;height:84px;border-radius:50%;background:var(--red);font-style:normal;font-size:30px;padding-left:6px;transition:transform .3s}.player button:hover i{transform:scale(1.1)}
@@ -75,7 +75,7 @@ header.top{position:absolute;inset:0 0 auto;z-index:5;padding:22px 24px;display:
 .person small{font-size:11px;font-weight:900;letter-spacing:.18em;color:var(--red2);text-transform:uppercase}.person h3{margin-top:6px}.person p{margin:6px 0 0;font-size:16px}
 blockquote{margin:60px auto 0;max-width:760px;text-align:center;font-size:clamp(20px,3vw,28px);line-height:1.5;color:#fff;font-weight:500}blockquote cite{display:block;margin-top:16px;font-size:14px;font-style:normal;color:var(--mut);letter-spacing:.1em;text-transform:uppercase}
 /* journey */
-.journey{background:var(--bg2)}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:60px;counter-reset:s}
+.journey{background:#23272b99}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;margin-top:60px;counter-reset:s}
 .steps li{list-style:none;counter-increment:s;padding:28px 24px;border-top:2px solid var(--red);background:#ffffff06;border-radius:0 0 18px 18px}
 .steps li:before{content:"0" counter(s);display:block;font:400 44px/1 Anton;color:var(--red2);margin-bottom:14px}.steps b{display:block;margin-bottom:6px}.steps p{font-size:15px;margin:0}
 .steps{padding:0}
@@ -84,7 +84,7 @@ blockquote{margin:60px auto 0;max-width:760px;text-align:center;font-size:clamp(
 .igs a{display:flex;flex-direction:column;justify-content:space-between;min-height:170px;padding:20px;border:1px solid var(--line);border-radius:18px;text-decoration:none;background:#ffffff06;font-size:14px;font-weight:700;transition:.25s}
 .igs a:hover{border-color:var(--red);background:#c9a45c1a}.igs a span{font-size:12px;color:var(--red2);letter-spacing:.14em}
 /* offer */
-.offer{background:radial-gradient(ellipse at 50% 0,#c9a45c26,transparent 60%),var(--bg);text-align:center}
+.offer{background:radial-gradient(ellipse at 50% 0,#c9a45c26,transparent 60%);text-align:center}
 .box{max-width:760px;margin:56px auto 0;border:1px solid #c9a45c66;border-radius:30px;padding:clamp(28px,5vw,56px);background:linear-gradient(180deg,#ffffff0d,#ffffff04);text-align:left}
 .line{display:flex;justify-content:space-between;gap:20px;align-items:baseline;padding:20px 0;border-bottom:1px solid var(--line)}.line b{font-size:19px}.line small{display:block;color:var(--mut);font-size:14px;font-weight:400;margin-top:2px}.line em{font-style:normal;font-weight:900;white-space:nowrap;color:#ece6d6}
 .total{display:flex;justify-content:space-between;align-items:flex-end;gap:20px;padding:30px 0 6px;flex-wrap:wrap}.total small{display:block;font-size:12px;letter-spacing:.16em;text-transform:uppercase;color:var(--mut)}
@@ -97,13 +97,39 @@ summary:after{content:"+";position:absolute;right:4px;top:14px;font-size:28px;co
 .final{text-align:center;background:radial-gradient(ellipse at 50% 100%,#c9a45c33,transparent 65%)}.final h2{margin-bottom:34px}
 footer{border-top:1px solid var(--line);padding:46px 24px;text-align:center;font-size:14px;color:#9b9091}footer img{height:48px;margin:0 auto 16px;width:auto}footer p{margin:0 0 6px;color:#9b9091}
 .sticky{position:fixed;left:0;right:0;bottom:0;z-index:30;padding:12px 16px calc(12px + env(safe-area-inset-bottom));display:flex;justify-content:center;background:#1b1e21ee;backdrop-filter:blur(14px);border-top:1px solid var(--line);translate:0 110%;transition:translate .4s}.sticky.on{translate:0 0}.sticky .btn{min-height:50px;width:min(100%,420px)}
-/* reveal */
-.rv{opacity:0;translate:0 34px;transition:opacity 1s,translate 1s}.rv.in{opacity:1;translate:0 0}
-@media(prefers-reduced-motion:reduce){.btn,.btn:before{animation:none}.rv{opacity:1;translate:none;transition:none}.hero .bg{animation:none}html{scroll-behavior:auto}}
+/* reveal: entrada e saída */
+.rv{opacity:0;translate:0 60px;scale:.94;filter:blur(8px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),translate .9s cubic-bezier(.2,.7,.2,1),scale .9s cubic-bezier(.2,.7,.2,1),filter .9s;transition-delay:var(--d,0s)}
+.rv[data-fx=left]{translate:-80px 0}.rv[data-fx=right]{translate:80px 0}.rv[data-fx=zoom]{translate:0 0;scale:.8}
+.rv.in{opacity:1;translate:0 0;scale:1;filter:none}
+.rv.out{opacity:0;translate:0 -60px;scale:.96;filter:blur(6px);transition-duration:.6s;transition-delay:0s}
+/* orbs, vidro e 3D */
+.orbs{position:fixed;inset:0;z-index:0;pointer-events:none;overflow:hidden}
+.orbs i{position:absolute;border-radius:50%;filter:blur(70px);will-change:transform}
+.orbs i:nth-child(1){width:46vmax;height:46vmax;left:-14vmax;top:8vh;background:#c9a45c38}
+.orbs i:nth-child(2){width:38vmax;height:38vmax;right:-12vmax;top:40vh;background:#2fd16b24}
+.orbs i:nth-child(3){width:34vmax;height:34vmax;left:30vw;bottom:-14vmax;background:#c9a45c2b}
+main,footer{position:relative;z-index:1}
+.glass{background:linear-gradient(135deg,#ffffff24,#ffffff0b)!important;border:1px solid #ffffff2e!important;backdrop-filter:blur(20px) saturate(150%);-webkit-backdrop-filter:blur(20px) saturate(150%);box-shadow:0 26px 64px #00000066,inset 0 1px 0 #ffffff40,inset 0 -1px 0 #ffffff10!important;border-radius:26px;position:relative;overflow:hidden}
+.glass:after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(420px circle at var(--gx,50%) var(--gy,0%),#ffffff2b,transparent 55%);opacity:var(--go,0);transition:opacity .4s}
+.pan{padding:clamp(26px,4vw,48px)}
+.tilt{transform-style:preserve-3d;transform:perspective(1000px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg)) translateZ(0);transition:transform .25s ease-out,box-shadow .3s;will-change:transform}
+.tilt.hot{transition:transform .08s linear}
+[data-par] img,img[data-par]{will-change:transform}
+.ph,.shot,.person{perspective:1000px}
+.ph img,.shot img,.person img{transform:translate3d(0,var(--py,0px),0) scale(1.18)}
+.shot:hover img{transform:translate3d(0,var(--py,0px),0) scale(1.24)}
+.hero .bg{transform:translate3d(0,var(--py,0px),0) scale(1.1)!important;animation:none}
+.hero .wrap{transform:translate3d(0,var(--hy,0px),0);opacity:var(--ho,1)}
+.glass .num,.glass h3{transform:translateZ(40px)}
+.shot span{padding:8px 14px;border-radius:999px;background:#ffffff1f;border:1px solid #ffffff33;backdrop-filter:blur(14px);left:16px;bottom:16px}
+.person div{background:none;padding:0;left:16px;right:16px;bottom:16px;padding:22px 24px;border-radius:20px;background:linear-gradient(135deg,#1b1e2188,#1b1e2155);border:1px solid #ffffff2e;backdrop-filter:blur(18px)}
+.steps li:nth-child(2){--d:.12s}.steps li:nth-child(3){--d:.24s}.steps li:nth-child(4){--d:.36s}.igs a:nth-child(2){--d:.1s}.igs a:nth-child(3){--d:.2s}.igs a:nth-child(4){--d:.3s}.igs a:nth-child(5){--d:.4s}.steps li{border-radius:22px;border-top:1px solid #ffffff2e}
+@media(prefers-reduced-motion:reduce){.rv,.rv.out{opacity:1;translate:none;scale:1;filter:none;transition:none}.tilt{transform:none}.ph img,.shot img,.person img{transform:scale(1.05)}.hero .wrap{transform:none;opacity:1}.orbs i{transform:none!important}.btn,.btn:before{animation:none}.rv{opacity:1;translate:none;transition:none}.hero .bg{animation:none}html{scroll-behavior:auto}}
 @media(max-width:860px){body{font-size:17px}.course,.course.rev{grid-template-columns:1fr}.course.rev .ph{order:0}.grid3{grid-template-columns:1fr;max-width:420px;margin:auto}.steps{grid-template-columns:1fr 1fr}.igs{grid-template-columns:1fr 1fr}.exp{grid-template-columns:1fr}.stats{gap:8px}.stats span{font-size:11px}}
 @media(max-width:480px){.steps,.igs{grid-template-columns:1fr}.line{flex-direction:column;gap:4px}.guar{flex-direction:column;text-align:center}.hero .btn{width:100%}}
 </style></head>
 <body>
+<div class="orbs" aria-hidden="true"><i data-orb="0.12"></i><i data-orb="-0.18"></i><i data-orb="0.08"></i></div>
 <header class="top"><img src="/media/thermolins-2.webp" alt="ThermoLins Resinas Termoplásticas" width="162" height="54"></header>
 <main>
 <section class="hero" id="inicio"><div class="bg" aria-hidden="true"></div>
@@ -117,24 +143,24 @@ footer{border-top:1px solid var(--line);padding:46px 24px;text-align:center;font
 <p class="rv">Uma prótese flexível bem feita <b>não termina na injeção</b>.</p>
 <p class="rv">Ela se decide na montagem, na escolha do material, no <em>alisamento</em> e no <em>polimento</em>, em cada detalhe que o paciente nunca vai ver, mas vai sentir todos os dias.</p>
 <p class="rv">Foi com mais de 20 anos de bancada que a ThermoLins organizou esse caminho em <b>duas formações</b> que se completam: <b>a técnica</b> e <b>o acabamento</b>.</p>
-<div class="stats rv"><div><b>20+</b><span>anos de experiência</span></div><div><b>40+</b><span>aulas práticas</span></div><div><b>150+</b><span>técnicos no grupo</span></div></div>
+<div class="stats rv"><div class="glass tilt pan" data-tilt="10"><b>20+</b><span>anos de experiência</span></div><div class="glass tilt pan" data-tilt="10"><b>40+</b><span>aulas práticas</span></div><div class="glass tilt pan" data-tilt="10"><b>150+</b><span>técnicos no grupo</span></div></div>
 </div></section>
 
 <section class="pad gal" id="resultados"><div class="wrap"><div class="head rv"><div class="eyebrow">Resultados reais</div><h2>O resultado está<br>nos detalhes</h2><p>Trabalhos feitos com o método ThermoLins, da bancada ao brilho final.</p></div>
 <div class="grid3">
-<figure class="shot rv" style="margin:0"><img loading="lazy" src="/media/thermolins-5.webp" alt="Prótese flexível sobre modelo" width="679" height="809"><span>Montagem e ajuste</span></figure>
-<figure class="shot rv" style="margin:0"><img loading="lazy" src="/media/thermolins-6.webp" alt="Prótese flexível com brilho" width="927" height="1140"><span>Brilho e translucidez</span></figure>
-<figure class="shot rv" style="margin:0"><img loading="lazy" src="/media/thermolins-1.webp" alt="Prótese e polipropileno ThermoLins" width="857" height="1200"><span>Material de qualidade</span></figure>
+<figure class="shot rv tilt" data-tilt="9" style="margin:0;--d:0.0s"><img loading="lazy" src="/media/thermolins-5.webp" alt="Prótese flexível sobre modelo" width="679" height="809"><span>Montagem e ajuste</span></figure>
+<figure class="shot rv tilt" data-tilt="9" style="margin:0;--d:0.15s"><img loading="lazy" src="/media/thermolins-6.webp" alt="Prótese flexível com brilho" width="927" height="1140"><span>Brilho e translucidez</span></figure>
+<figure class="shot rv tilt" data-tilt="9" style="margin:0;--d:0.3s"><img loading="lazy" src="/media/thermolins-1.webp" alt="Prótese e polipropileno ThermoLins" width="857" height="1200"><span>Material de qualidade</span></figure>
 </div></div></section>
 
 <section class="pad" id="formacao"><div class="wrap">
 <div class="head rv" style="text-align:center;margin-bottom:90px"><div class="eyebrow">A formação</div><h2>Dois cursos.<br>Um caminho completo.</h2></div>
-<article class="course"><div class="ph rv"><img loading="lazy" src="/media/thermolins-5.webp" alt="Trabalho em prótese flexível" width="679" height="809"></div>
-<div class="rv"><div class="num">01</div><div class="tag">CONFECÇÃO</div><h3>Prótese Flexível com Excelência</h3>
+<article class="course"><div class="ph rv tilt" data-fx="zoom" data-tilt="7"><img loading="lazy" src="/media/thermolins-5.webp" alt="Trabalho em prótese flexível" width="679" height="809"></div>
+<div class="rv glass tilt pan" data-fx="right" data-tilt="5"><div class="num">01</div><div class="tag">CONFECÇÃO</div><h3>Prótese Flexível com Excelência</h3>
 <p style="margin-top:18px">Aprenda a técnica de prótese flexível, dos fundamentos ao acabamento. Feito para quem está começando e para quem já tem experiência.</p>
 <ul class="checks"><li>19 módulos de conteúdo técnico</li><li>Suporte direto com Thiago Lins</li><li>Gravações de aulas ao vivo</li><li>Grupo de alunos no WhatsApp com Thiago Lins</li><li>Certificado e 2 anos de acesso ao conteúdo</li></ul></div></article>
-<article class="course rev"><div class="ph rv"><img loading="lazy" src="/media/thermolins-6.webp" alt="Prótese flexível polida" width="927" height="1140"></div>
-<div class="rv"><div class="num">02</div><div class="tag">ACABAMENTO · NOVO</div><h3>Maestros do Polimento</h3>
+<article class="course rev"><div class="ph rv tilt" data-fx="zoom" data-tilt="7"><img loading="lazy" src="/media/thermolins-6.webp" alt="Prótese flexível polida" width="927" height="1140"></div>
+<div class="rv glass tilt pan" data-fx="left" data-tilt="5"><div class="num">02</div><div class="tag">ACABAMENTO · NOVO</div><h3>Maestros do Polimento</h3>
 <p style="margin-top:18px">Domine o acabamento e o polimento de próteses flexíveis em material termoplástico, com técnicas voltadas ao brilho espelhado.</p>
 <ul class="checks"><li>Passo a passo do polimento</li><li>Técnicas avançadas de acabamento</li><li>Prevenção de erros que comprometem a estética</li><li>Materiais e ferramentas recomendados</li><li>Aulas práticas e acompanhamento de dúvidas pelo e-mail de suporte</li></ul></div></article>
 </div></section>
@@ -143,23 +169,23 @@ footer{border-top:1px solid var(--line);padding:46px 24px;text-align:center;font
 <div class="player rv" id="player"><button type="button" aria-label="Assistir à apresentação"><i>▶</i>Assistir à apresentação</button></div></div></section>
 
 <section class="pad" id="especialistas"><div class="wrap"><div class="head rv" style="text-align:center"><div class="eyebrow">Quem ensina</div><h2>20 anos de prática,<br>em um método</h2></div>
-<div class="exp"><figure class="person rv" style="margin:0"><img loading="lazy" src="/media/thermolins-3.webp" alt="Thiago Lins" width="880" height="1100"><div><small>Fundador ThermoLins</small><h3>Thiago Lins</h3><p>Mais de 20 anos de experiência no método.</p></div></figure>
-<figure class="person rv" style="margin:0"><img loading="lazy" src="/media/thermolins-4.webp" alt="João, especialista em acabamento e polimento" width="880" height="1100"><div><small>Maestros do Polimento</small><h3>João</h3><p>Especialista em acabamento e polimento.</p></div></figure></div>
+<div class="exp"><figure class="person rv tilt" data-tilt="8" style="margin:0"><img loading="lazy" src="/media/thermolins-3.webp" alt="Thiago Lins" width="880" height="1100"><div><small>Fundador ThermoLins</small><h3>Thiago Lins</h3><p>Mais de 20 anos de experiência no método.</p></div></figure>
+<figure class="person rv tilt" data-tilt="8" style="margin:0"><img loading="lazy" src="/media/thermolins-4.webp" alt="João, especialista em acabamento e polimento" width="880" height="1100"><div><small>Maestros do Polimento</small><h3>João</h3><p>Especialista em acabamento e polimento.</p></div></figure></div>
 <blockquote class="rv">“Porque o que entregamos aos nossos pacientes precisa ser o mesmo que faríamos para nossa família. O melhor.”<cite>Thiago Lins, fundador da ThermoLins</cite></blockquote></div></section>
 
 <section class="pad journey"><div class="wrap"><div class="head rv" style="text-align:center"><div class="eyebrow">A jornada</div><h2>Do primeiro passo<br>ao brilho final</h2></div>
-<ol class="steps rv"><li><b>Fundamentos</b><p>Entenda o material, o processo e a técnica de prótese flexível.</p></li><li><b>Confecção</b><p>Acompanhe cada etapa em aulas gravadas e ao vivo.</p></li><li><b>Acabamento</b><p>Alise e prepare a peça com ferramentas adequadas.</p></li><li><b>Polimento</b><p>Chegue ao brilho espelhado e evite erros que comprometem a estética.</p></li></ol></div></section>
+<ol class="steps"><li class="glass tilt rv" data-tilt="10"><b>Fundamentos</b><p>Entenda o material, o processo e a técnica de prótese flexível.</p></li><li class="glass tilt rv" data-tilt="10"><b>Confecção</b><p>Acompanhe cada etapa em aulas gravadas e ao vivo.</p></li><li class="glass tilt rv" data-tilt="10"><b>Acabamento</b><p>Alise e prepare a peça com ferramentas adequadas.</p></li><li class="glass tilt rv" data-tilt="10"><b>Polimento</b><p>Chegue ao brilho espelhado e evite erros que comprometem a estética.</p></li></ol></div></section>
 
 <section class="pad"><div class="wrap"><div class="head rv" style="text-align:center"><div class="eyebrow">Quem aplica recomenda</div><h2>Relatos de quem<br>vive o método</h2><p style="max-width:520px;margin:18px auto 0">Veja depoimentos de alunos e profissionais no Instagram.</p></div>
-<div class="igs rv">
-<a href="https://www.instagram.com/p/DAB5549umvC/" target="_blank" rel="noopener"><span>INSTAGRAM</span>Depoimento 01 ↗</a>
-<a href="https://www.instagram.com/p/DAOzWK8MAvf/" target="_blank" rel="noopener"><span>INSTAGRAM</span>Depoimento 02 ↗</a>
-<a href="https://www.instagram.com/p/DMbKVwJsEKG/" target="_blank" rel="noopener"><span>INSTAGRAM</span>Depoimento 03 ↗</a>
-<a href="https://www.instagram.com/p/DMfF8dXO4T-/" target="_blank" rel="noopener"><span>INSTAGRAM</span>Depoimento 04 ↗</a>
-<a href="https://www.instagram.com/p/DMtPFW4JFod/" target="_blank" rel="noopener"><span>INSTAGRAM</span>Depoimento 05 ↗</a></div></div></section>
+<div class="igs">
+<a class="glass tilt rv" data-tilt="12" href="https://www.instagram.com/p/DAB5549umvC/" target="_blank" rel="noopener"><span>INSTAGRAM</span>Depoimento 01 ↗</a>
+<a class="glass tilt rv" data-tilt="12" href="https://www.instagram.com/p/DAOzWK8MAvf/" target="_blank" rel="noopener"><span>INSTAGRAM</span>Depoimento 02 ↗</a>
+<a class="glass tilt rv" data-tilt="12" href="https://www.instagram.com/p/DMbKVwJsEKG/" target="_blank" rel="noopener"><span>INSTAGRAM</span>Depoimento 03 ↗</a>
+<a class="glass tilt rv" data-tilt="12" href="https://www.instagram.com/p/DMfF8dXO4T-/" target="_blank" rel="noopener"><span>INSTAGRAM</span>Depoimento 04 ↗</a>
+<a class="glass tilt rv" data-tilt="12" href="https://www.instagram.com/p/DMtPFW4JFod/" target="_blank" rel="noopener"><span>INSTAGRAM</span>Depoimento 05 ↗</a></div></div></section>
 
 <section class="pad offer" id="oferta"><div class="wrap"><div class="eyebrow rv">Investimento</div><h2 class="rv">Tudo o que você<br>recebe</h2>
-<div class="box rv">
+<div class="box rv glass tilt" data-tilt="4">
 <div class="line"><div><b>Prótese Flexível com Excelência</b><small>19 módulos, aulas gravadas, suporte, certificado e grupo de alunos</small></div><em>R$ 997,00</em></div>
 <div class="line"><div><b>Maestros do Polimento</b><small>Acabamento avançado e polimento espelhado</small></div><em>R$ 697,00</em></div>
 <div class="total"><div><small>Os dois cursos</small><strong>R$ 1.694,00</strong></div><div style="text-align:right;font-size:14px;color:var(--mut)">Pix, cartão ou boleto</div></div>
@@ -189,5 +215,25 @@ const st=document.getElementById('sticky'),hero=document.getElementById('inicio'
 new IntersectionObserver(()=>{const hp=hero.getBoundingClientRect().bottom<0,op=of.getBoundingClientRect(),inOffer=op.top<innerHeight*.6&&op.bottom>0;st.classList.toggle('on',hp&&!inOffer)}).observe(hero);
 addEventListener('scroll',()=>{const hp=hero.getBoundingClientRect().bottom<0,op=of.getBoundingClientRect(),inOffer=op.top<innerHeight*.6&&op.bottom>0;st.classList.toggle('on',hp&&!inOffer)},{passive:true});
 document.querySelector('#player button').addEventListener('click',e=>{const p=e.currentTarget.parentNode;p.innerHTML='<iframe src="https://www.youtube-nocookie.com/embed/8GMjAUXJlrs?playsinline=1&rel=0&autoplay=1" title="Conheça o método ThermoLins" allow="autoplay;encrypted-media;picture-in-picture" allowfullscreen></iframe>'});
+</script>
+<script>
+(()=>{const rm=matchMedia('(prefers-reduced-motion: reduce)').matches;if(rm)return;
+const fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
+/* entrada e saida */
+const rvs=[...document.querySelectorAll('.rv')];
+const io2=new IntersectionObserver(es=>es.forEach(e=>{const t=e.target;if(e.isIntersecting){t.classList.remove('out');t.classList.add('in')}else{t.classList.remove('in');t.classList.toggle('out',e.boundingClientRect.top<0)}}),{threshold:.08});
+rvs.forEach(e=>{io.unobserve(e);io2.observe(e)});
+/* tilt 3D + brilho de vidro */
+if(fine)document.querySelectorAll('.tilt').forEach(el=>{const m=+el.dataset.tilt||8;
+el.addEventListener('pointermove',ev=>{const r=el.getBoundingClientRect(),x=(ev.clientX-r.left)/r.width,y=(ev.clientY-r.top)/r.height;el.classList.add('hot');el.style.setProperty('--ry',((x-.5)*m*2).toFixed(2)+'deg');el.style.setProperty('--rx',((.5-y)*m*2).toFixed(2)+'deg');el.style.setProperty('--gx',x*100+'%');el.style.setProperty('--gy',y*100+'%');el.style.setProperty('--go',1)});
+el.addEventListener('pointerleave',()=>{el.classList.remove('hot');el.style.setProperty('--rx','0deg');el.style.setProperty('--ry','0deg');el.style.setProperty('--go',0)})});
+/* parallax */
+const pars=[...document.querySelectorAll('.ph,.shot,.person')],orbs=[...document.querySelectorAll('[data-orb]')],bg=document.querySelector('.hero .bg'),hw=document.querySelector('.hero .wrap'),hero=document.getElementById('inicio');
+let tick=false;const run=()=>{tick=false;const y=scrollY,vh=innerHeight;
+bg.style.setProperty('--py',(y*.25).toFixed(1)+'px');if(y<vh*1.2){hw.style.setProperty('--hy',(y*-.12).toFixed(1)+'px');hw.style.setProperty('--ho',Math.max(0,1-y/(vh*.8)).toFixed(2))}
+orbs.forEach(o=>o.style.transform='translate3d(0,'+(y*+o.dataset.orb).toFixed(1)+'px,0)');
+pars.forEach(p=>{const r=p.getBoundingClientRect();if(r.bottom<-100||r.top>vh+100)return;const c=(r.top+r.height/2-vh/2)/vh;p.style.setProperty('--py',(c*-46).toFixed(1)+'px')})};
+addEventListener('scroll',()=>{if(!tick){tick=true;requestAnimationFrame(run)}},{passive:true});addEventListener('resize',run);run();
+})();
 </script>
 </body></html>
